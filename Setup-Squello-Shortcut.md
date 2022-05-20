@@ -1,4 +1,4 @@
-### This is how to get a Squello shortcut under 'Apps' in Squeak:
+This is how to get a Squello shortcut under 'Apps' in Squeak:
 ```smalltalk
 TheWorldMenu registerOpenCommand: {'Squello' . {SPBConstructor . #open} . 'Open Squello window.'}.
 ```
