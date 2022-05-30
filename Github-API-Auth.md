@@ -1,8 +1,8 @@
 Token:
 ```smalltalk
-SPBGithubBoardProvider token: 'your-user-auth-token'
+SPBGithubAPI token: 'your-user-auth-token'
 ```
 Username:
 ```smalltalk
-SPBGithubBoardProvider username: 'your-user-name'
+SPBGithubAPI username: 'your-user-name'
 ```
