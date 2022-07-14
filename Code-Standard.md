@@ -11,9 +11,11 @@ Code Standard:
 ***
 Some code examples:
 
+```smalltalk
     ^ self lanes collect: [:each | self buildLaneSpecWith: aBuilder And: each].
+```
 
-
+```smalltalk
 buildSidebarDescriptionSpecWith: aBuilder
 
 	^ aBuilder pluggableTextSpec new
@@ -23,7 +25,9 @@ buildSidebarDescriptionSpecWith: aBuilder
 		getText: #activeCardDescription;
 		frame: (0@0.4 corner: 1@1);
 		yourself.
+```
 
+```smalltalk
 parseChange: aJsonObject (abstract)
 
 	| action change type |
@@ -38,3 +42,4 @@ parseChange: aJsonObject (abstract)
 				ifTrue: [type := #lane. change := self cardCreated: aJsonObject].
 			action = 'deleted'
 				ifTrue: [change := self cardDeleted: aJsonObject]].
+```
