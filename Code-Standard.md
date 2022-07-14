@@ -1,10 +1,40 @@
 Code Standard:
-- nach return value ein Punkt
-- keine Punkte in eckigen Klammern 
-- Leerzeile nach Methodenheader
-- Leerzeile vor return
-- keine Leerzeile nach Variablendefinierung
-- ifTrue und ifFalse in die nächste Zeile und einrücken dann direkt dahinter die Block Closure (Beispiel im Google Docs)
+- after return value a dot
+- no dots before ending of block closure 
+- space after method header
+- space after return tick (^ ...)
+- no space after variable definement
+- ifTrue and ifFalse in the next row and indent than directly behind the block closure, same for collect:, do:, etc.
+- when return contains something with :collect or :ifNil or :ifTrue etc. than write everything in one row
 
 
-Siehe [Google Docs](https://docs.google.com/document/d/1j4VQGZWA-7aIg_hKNTgF0kPKxXUVuOVJ1pAG5REagEQ/edit)
+***
+Some code examples:
+
+    ^ self lanes collect: [:each | self buildLaneSpecWith: aBuilder And: each].
+
+
+buildSidebarDescriptionSpecWith: aBuilder
+
+	^ aBuilder pluggableTextSpec new
+		model: self;
+		name: #sidebarDescription;
+		setText: #updateActiveCardDescription:;
+		getText: #activeCardDescription;
+		frame: (0@0.4 corner: 1@1);
+		yourself.
+
+parseChange: aJsonObject (abstract)
+
+	| action change type |
+	
+	action := aJsonObject at: 'action'.
+	
+	(aJsonObject includesKey: 'project_card') 
+		ifTrue: [type := #card.
+			action = 'moved' 
+				ifTrue: [change := self cardMoved: aJsonObject].
+			action = 'created'
+				ifTrue: [type := #lane. change := self cardCreated: aJsonObject].
+			action = 'deleted'
+				ifTrue: [change := self cardDeleted: aJsonObject]].
