@@ -6,6 +6,7 @@ Code Standard:
 - no space after variable definement
 - ifTrue and ifFalse in the next row and indent than directly behind the block closure, same for collect:, do:, etc.
 - when return contains something with :collect or :ifNil or :ifTrue etc. than write everything in one row
+- write specific object while looping through OrderedCollection, do not use :each
 
 
 ***
@@ -42,4 +43,11 @@ parseChange: aJsonObject (abstract)
 				ifTrue: [type := #lane. change := self cardCreated: aJsonObject].
 			action = 'deleted'
 				ifTrue: [change := self cardDeleted: aJsonObject]].
+```
+
+```smalltalk
+
+	self columns
+		do: [:column | column changeProvider: self changeProvider].
+
 ```
