@@ -13,7 +13,7 @@ Code Standard:
 Some code examples:
 
 ```smalltalk
-    ^ self lanes collect: [:each | self buildLaneSpecWith: aBuilder And: each].
+    ^ self columns collect: [:column| self buildLaneSpecWith: aBuilder And: column].
 ```
 
 ```smalltalk
