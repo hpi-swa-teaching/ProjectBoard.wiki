@@ -13,7 +13,7 @@ Code Standard:
 Some code examples:
 
 ```smalltalk
-    ^ self columns collect: [:column | self buildColumnSpecWith: aBuilder And: column].
+    ^ self columns collect: [:column | self buildColumnSpecWith: aBuilder and: column].
 ```
 
 ```smalltalk
