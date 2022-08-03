@@ -5,7 +5,7 @@ Code Standard:
 - space after return tick (^ ...)
 - no space after variable definement
 - ifTrue and ifFalse in the next row and indent than directly behind the block closure, same for collect:, do:, etc.
-- when return contains something with :collect or :ifNil or :ifTrue etc. than write everything in one row
+- when return contains something with :collect or :ifNil or :ifTrue etc. than write everything in one row (except when line get's too long)
 - write specific object while looping through OrderedCollection, do not use :each
 
 
