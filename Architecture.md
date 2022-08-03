@@ -6,7 +6,7 @@ Columns only have a title; cards have title, description, and **SPBLabel**s (wit
 ### GitHub connection & authentication
 Board, columns and cards all communicate with GitHub via the same **SPBGithubBoardProvider** that uses an **SPBGithubAPI** to send HTTP requests to GitHub and converts the responses to domain objects for the board components. Objects do not communicate with the **SPBGithubAPI** directly, but only via the BoardProvider. While the API returns JsonObjects, the Board Provider should return domain objects. 
 For real-time updates, an **SPBGithubChangeProvider** is used to communicate with a ruby script written by us that is set up to receive and manage all relevant board events provided by GitHub using webhooks.  
-If no user is signed in or necessary Authorization is missing, an **SPBAuthenticator** is used to prompt for GitHub username and access token. It also checks for the token scopes (see README).  
+If no user is signed in or necessary Authorization is missing, an **SPBAuthenticator** is used to prompt for GitHub username and access token. It also checks for the token scopes (see [README](https://github.com/hpi-swa-teaching/ProjectBoard#authentication-token)).  
 ### Visual elements
 **SPBIndicatorDetection** and its subclasses are transparent dummy morphs laying over cards and lanes to catch mouse drag events. They are used to show an indicator (orange line) where a card is going to be dropped while dragging. When moving columns, an **SPBGhostColumn** is used to represent the column's future position.  
 The whole UI (window with lane area and sidebar) is built by MorphicToolBuilder which required some additional ToolBuilderSpecs (the remaining classes).
