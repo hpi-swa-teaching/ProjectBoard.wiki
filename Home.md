@@ -1,4 +1,4 @@
-Welcome to the ProjectBoard wiki! For our main project documentation, see following pages:
+Welcome to the ProjectBoard wiki! For our main project documentation, see the following pages:
 * [Architecture](https://github.com/hpi-swa-teaching/ProjectBoard/wiki/Architecture)
 * [Features](https://github.com/hpi-swa-teaching/ProjectBoard/wiki/Features)
 * [Project Presentation](https://github.com/hpi-swa-teaching/ProjectBoard/wiki/Project-Presentation-(2022))
