@@ -1,1 +1,3 @@
-Welcome to the ProjectBoard wiki!
+Welcome to the ProjectBoard wiki! For our project documentation, see following pages:
+
+
