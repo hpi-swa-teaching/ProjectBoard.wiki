@@ -1,4 +1,4 @@
-If you need to change your token and/or username, use the following commands inside a Workspace. If you want to be prompted again the next time you start Squello, set the token to `nil`.
+If you need to change your token and/or username manually, use the following commands inside a Workspace. If you want to be prompted again the next time you start Squello, set the token to `nil`.
 
 Token:
 ```smalltalk
