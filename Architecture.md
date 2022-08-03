@@ -8,4 +8,4 @@ Board, columns and cards all communicate with GitHub via the same **SPBGithubBoa
 If no user is signed in or necessary Authorization is missing, an **SPBAuthenticator** is used to prompt for GitHub username and access token. It also checks for the token scopes (see README).  
 ### Visual elements
 **SPBIndicatorDetection** and its subclasses are transparent dummy morphs laying over cards and lanes to catch mouse drag events. They are used to show an indicator (orange line) where a card is going to be dropped while dragging. When moving columns, an **SPBGhostColumn** is used to represent the column's future position.  
-The whole UI (window with lane area and SPBSidebar) is built by MorphicToolBuilder which required some additional ToolBuilderSpecs (the remaining classes).
+The whole UI (window with lane area and sidebar) is built by MorphicToolBuilder which required some additional ToolBuilderSpecs (the remaining classes).
