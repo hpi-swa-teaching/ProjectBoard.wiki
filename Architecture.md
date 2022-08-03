@@ -1,6 +1,6 @@
 All the classes in the Squello-Core package have the prefix **SPB** (for **S**quello **P**roject **B**oard).  
 ### Basic structures
-**SPBBoard** is the orchestrating class for most features, it manages the construction (holds all toolbuilder methods) and it is (together with the **SPBSidebar**) the model behind the runtime structure.
+**SPBBoard** is the orchestrating class for most features, it manages the construction (holds all toolbuilder methods) and it is together with the **SPBSidebar** the model behind the runtime structure.
 A board has multiple **SPBColumn**s, each of which have multiple **SPBCard**s (until now: only GitHub issues added to the specific project).  
 Columns only have a title; cards have title, description, and **SPBLabel**s (with color and name) and **SPBAssignee**s (GitHub users with their name).  
 ### GitHub connection & authentication
