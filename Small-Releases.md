@@ -1,0 +1,2 @@
+Among others, we have applied the XP-practice Small releases.  
+In our case, this meant that we put out a new working [release](https://github.com/hpi-swa-teaching/ProjectBoard/releases) of Squello at the end of every sprint (meaning every 7 or 14 days).
