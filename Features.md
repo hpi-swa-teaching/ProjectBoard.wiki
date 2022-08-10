@@ -14,3 +14,4 @@ Please also take a look at our releases for more detailed information:
 [Release 1.3](https://github.com/hpi-swa-teaching/ProjectBoard/releases/tag/v1.3)  
 [Release 1.4](https://github.com/hpi-swa-teaching/ProjectBoard/releases/tag/v1.4)  
 [Release 1.5](https://github.com/hpi-swa-teaching/ProjectBoard/releases/tag/v1.5)
+[Release 1.5](https://github.com/hpi-swa-teaching/ProjectBoard/releases/tag/v1.6)
