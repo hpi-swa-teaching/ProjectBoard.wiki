@@ -7,6 +7,7 @@ Code Standard:
 - `ifTrue:` and `ifFalse:` in the next row and indent than directly behind the block closure, same for `collect:`, `do:`, etc.
 - when return contains something with `collect:` or `ifNil:` or `ifTrue:` etc. than write everything in one row (except when the line get's too long)
 - write specific object while looping through a Collection, do not use `:each`
+- methods that do nothing, for example in dummy classes like `SPBNullCard` should contain the comment `"do nothing"`
 
 
 ***
