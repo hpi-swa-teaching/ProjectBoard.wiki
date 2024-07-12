@@ -1,10 +1,1 @@
-If you need to change your token and/or username manually, use the following commands inside a Workspace. If you want to be prompted again the next time you start Squello, set the token to `nil`.
-
-Token:
-```smalltalk
-SPBGithubAPI token: 'your-user-auth-token'
-```
-Username:
-```smalltalk
-SPBGithubAPI username: 'your-user-name'
-```
+You can change your Github username and token anytime by opening the authenticator, which is found at the Login/Logout-section of the landing page. 
