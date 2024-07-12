@@ -1,0 +1,3 @@
+### Features to add
+* We recommend adding the features of the new GitHub projects
+* Webhook: The webhook doesn't work anymore which means that real-time changes won't be visible while a board is opened in Squello. This is because the feature was using a temporary free server and using it as a permanent solution would cost money. We deleted the class containing the method that used the webhook (to eliminate dead code). Since we were mainly busy refactoring the API, we haven't found a solution to this problem yet.
