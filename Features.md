@@ -1,11 +1,12 @@
 ### Feature Overview:
+* create local board
 * load project board (URL maybe specific project board or repo with one or more boards)
 * Columns: Create, edit title, move
-* Cards: Create, edit (title, description, labels, assignees), move, detailed view in the sidebar
+* Cards: Create, edit (title, description, labels, assignees), move, right-click context menu, detailed view in the sidebar
 * UI: dynamic column & card heights, scrollable columns, visual indicator for dragged card
 * User authentication
-* Real-time updates via webhook
-* Shortcut in Apps menu (is automatically set up when installing sar, when cloning GitHub repo: execute `SPBBoard registerInAppsMenu`)
+* ~~Real-time updates via webhook~~ currently nonfunctional
+* Shortcut in Apps menu (is automatically set up when installing sar, when cloning GitHub repo: execute `SPBLandingPage registerInAppsMenu`)
 
 Please also take a look at our releases for more detailed information:  
 [Release 1.0](https://github.com/hpi-swa-teaching/ProjectBoard/releases/tag/v1.0)  
