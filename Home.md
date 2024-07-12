@@ -8,3 +8,4 @@ Welcome to the ProjectBoard wiki! For our main project documentation, see the fo
 * [Coding Standards](https://github.com/hpi-swa-teaching/ProjectBoard/wiki/Code-Standard)
 * [Webhooks](https://github.com/hpi-swa-teaching/ProjectBoard/wiki/Webhooks)
 * [Small Releases](https://github.com/hpi-swa-teaching/ProjectBoard/wiki/Small-Releases)
+* [Infos for future groups](https://github.com/hpi-swa-teaching/ProjectBoard/wiki/For-future-groups)
